@@ -1,4 +1,5 @@
-﻿using Bank.Domain.Interfaces;
+﻿using Bank.Application.Services.Interfaces;
+using Bank.Domain.Interfaces;
 using Bank.Domain.Models;
 using System;
 using System.Collections.Generic;
@@ -6,7 +7,7 @@ using System.Text;
 
 namespace Bank.Application.Services.Implementation
 {
-	public class UserService
+	public class UserService  : IUserService
 	{
 
 		// DI 

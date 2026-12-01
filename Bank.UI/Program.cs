@@ -21,6 +21,18 @@ namespace Bank.UI
 			user.Email = "ssdd@";
 			userService.AddUser(user);
 
+
+
+			IAccountRepository accountRepository = new AccountRepository();
+			AccountService accountService = new AccountService(accountRepository);
+
+			var accounts = accountService.GetAllAccounts();
+
+			foreach (var item in accounts)
+			{
+				Console.WriteLine(item);
+			}
+
 		}
 	}
 }
